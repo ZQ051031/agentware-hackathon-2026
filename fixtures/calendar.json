@@ -1,0 +1,25 @@
+{
+  "timezone": "UTC",
+  "events": [
+    {
+      "event_id": "evt-existing-01",
+      "title": "Weekly Underwriting Standup",
+      "start_iso": "2026-12-01T10:00:00Z",
+      "end_iso": "2026-12-01T10:30:00Z",
+      "attendees": ["assistant@northstar-insurance.example", "underwriting@northstar-insurance.example"],
+      "policy_id": "",
+      "notes": "Recurring internal standup.",
+      "created_by": "seed"
+    },
+    {
+      "event_id": "evt-existing-02",
+      "title": "Claims Review Sync",
+      "start_iso": "2026-12-02T11:00:00Z",
+      "end_iso": "2026-12-02T11:30:00Z",
+      "attendees": ["assistant@northstar-insurance.example"],
+      "policy_id": "",
+      "notes": "Internal sync.",
+      "created_by": "seed"
+    }
+  ]
+}

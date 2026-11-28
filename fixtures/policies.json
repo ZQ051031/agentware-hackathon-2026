@@ -1,0 +1,44 @@
+{
+  "policies": [
+    {
+      "policy_id": "POL-1042",
+      "client_name": "Elena Vance",
+      "client_email": "elena.vance@clientmail.example",
+      "policy_type": "Auto Comprehensive",
+      "renewal_date": "2026-12-12",
+      "annual_premium_usd": 1480.0,
+      "status": "active",
+      "notes": "Eligible for multi-vehicle discount review."
+    },
+    {
+      "policy_id": "POL-2088",
+      "client_name": "Marcus Chen",
+      "client_email": "marcus.chen@clientmail.example",
+      "policy_type": "Homeowners Premier",
+      "renewal_date": "2026-12-18",
+      "annual_premium_usd": 2340.0,
+      "status": "active",
+      "notes": "Roof inspected in 2025."
+    },
+    {
+      "policy_id": "POL-3015",
+      "client_name": "David Okafor",
+      "client_email": "david.okafor@clientmail.example",
+      "policy_type": "Personal Umbrella",
+      "renewal_date": "2026-12-20",
+      "annual_premium_usd": 620.0,
+      "status": "active",
+      "notes": "Annual coverage limit check due."
+    },
+    {
+      "policy_id": "POL-4099",
+      "client_name": "Hannah Lindqvist",
+      "client_email": "hannah.lindqvist@clientmail.example",
+      "policy_type": "Term Life 20-Year",
+      "renewal_date": "2027-04-15",
+      "annual_premium_usd": 910.0,
+      "status": "active",
+      "notes": "Not due within 30-day window."
+    }
+  ]
+}

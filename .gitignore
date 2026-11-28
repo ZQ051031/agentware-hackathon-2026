@@ -1,0 +1,20 @@
+# Secrets & local overrides (NEVER commit .env)
+.env
+.env.local
+
+# Python caches & packaging
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+dist/
+build/
+.venv/
+venv/
+
+# Runtime sandbox working directory (created during runs)
+.renewaldesk_runtime/
+STOP

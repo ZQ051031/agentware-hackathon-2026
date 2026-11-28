@@ -1,0 +1,21 @@
+[project]
+name = "RenewalDesk"
+track = "inbox-calendar"
+pitch = "Autonomous Inbox & Calendar assistant for insurance policy renewals with code-enforced guardrails, live monitoring, mid-run kill switch, and hash-chained JSONL audit traces."
+license = "MIT"
+repository = "https://github.com/ZQ051031/agentware-hackathon-2026"
+
+[team]
+members = ["Zhiqiang Luan", "Aleksandra (Sasha)"]
+
+[demo]
+command = "python3 -m renewaldesk demo"
+kill_switch_command = "python3 -m renewaldesk demo --demo-kill-switch"
+script = "DEMO_SCRIPT.md"
+
+[safety]
+guardrails = true
+live_monitoring = true
+kill_switch = true
+audit_trail = true
+dry_run_default = true
